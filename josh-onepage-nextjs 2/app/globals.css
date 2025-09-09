@@ -1,0 +1,30 @@
+:root{
+  --bg:#0b0f1a; --card:#101827; --text:#e5e7eb; --muted:#9ca3af; --accent:#60a5fa; --ring:rgba(96,165,250,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji'}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 8px}
+.brand{font-weight:700;letter-spacing:.2px}
+nav a{margin-left:18px;font-size:14px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;padding:40px 0 24px;align-items:center}
+.title{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 10px}
+.subtitle{color:var(--muted);margin:0 0 22px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 16px;background:var(--accent);color:#0b1020;border-radius:10px;font-weight:700;border:2px solid transparent}
+.btn:hover{filter:brightness(1.05);text-decoration:none}
+.btn.secondary{background:transparent;color:var(--text);border-color:rgba(255,255,255,.15)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+h2{font-size:18px;letter-spacing:.4px;margin:0 0 10px;color:#dbeafe}
+.list{margin:10px 0 0;padding:0;list-style:none;color:var(--muted)}
+.list li{margin:8px 0}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(96,165,250,.12);border:1px solid rgba(96,165,250,.35);color:#bfdbfe;font-size:12px}
+.section{padding:30px 0}
+.kpis{display:flex;gap:12px;flex-wrap:wrap}
+.kpi{flex:1 1 180px}
+footer{margin:36px 0 10px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.avatar{width:120px;height:120px;border-radius:16px;background:linear-gradient(135deg,rgba(96,165,250,.25),rgba(147,197,253,.1));border:1px solid rgba(255,255,255,.08)}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
